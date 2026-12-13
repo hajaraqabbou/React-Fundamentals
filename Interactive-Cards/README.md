@@ -1,16 +1,25 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Interactive Profile Cards
 
-Currently, two official plugins are available:
+Application React permettant d'interagir avec des cartes de profils.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Fonctionnalités
 
-## React Compiler
+- Composants réutilisables avec props.
+- Réactions Like et Dislike indépendantes.
+- Ajout de commentaires sur chaque profil.
+- Gestion des états avec useState.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies
 
-## Expanding the ESLint configuration
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Aperçu
+<img width="1387" height="755" alt="Capture d’écran 2026-12-13 193317" src="https://github.com/user-attachments/assets/3f4d12b2-a846-4325-b527-7edf7dc76e4e" />
+
+## Exécution
+
+    npm install
+    npm run dev
