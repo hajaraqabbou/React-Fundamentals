@@ -1,16 +1,29 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Random User Profiles
 
-Currently, two official plugins are available:
+Application React permettant de découvrir des profils aléatoires via l'API Random User.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Fonctionnalités
 
-## React Compiler
+- Récupération des données avec Axios.
+- Affichage de la photo, du nom, de l'email et du téléphone.
+- Génération d'un nouveau profil au clic.
+- Utilisation des props, useState et useEffect.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies
 
-## Expanding the ESLint configuration
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Axios](https://img.shields.io/badge/Axios-5A29E4)
+![CSS](https://img.shields.io/badge/CSS-1572B6)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Aperçu
+<img width="967" height="638" alt="Capture d’écran 2026-12-13 205754" src="https://github.com/user-attachments/assets/50e43637-0e6d-4aa2-8b0f-e9f3d33200b7" />
+<img width="1067" height="673" alt="Capture d’écran 2026-12-13 210241" src="https://github.com/user-attachments/assets/e3026501-210d-438f-b581-f614c650418e" />
+## Exécution
+
+    npm install
+    npm run dev
+
+## API
+
+[Random User API](https://randomuser.me/)
