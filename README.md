@@ -8,7 +8,7 @@ Collection de mini-projets pour explorer les fondamentaux de React.
 | Projet | Description |
 |--------|-------------|
 | [Interactive Cards](./Interactive-Cards) | Cartes interactives avec Like, Dislike et commentaires. |
-| [Random User Profiles](./Random-User-Profiles) | Affichage de profils aléatoires via une API REST. |
+| [Random User Profiles](./random-user-profiles) | Affichage de profils aléatoires via une API REST. |
 
 ## Notions abordées
 
